@@ -60,6 +60,18 @@ class StageRule(unittest.TestCase):
         self.assertEqual(r["stage"], 1)
         self.assertIn("ai-ahead-of-foundations", r["flags"])
 
+    def test_ai_ahead_at_stage2(self):
+        self.assertIn("ai-ahead-of-foundations", assess(S(D2=2, D4=1, D5=3, D6=2, D8=3))["flags"])
+
+    def test_ai_level_with_stage_not_flagged(self):
+        r = assess(S(D2=3, D4=4, D5=3, D6=3, D7=3, D8=4))
+        self.assertNotIn("ai-ahead-of-foundations", r["flags"])
+
+    def test_ai_blocked_by_data_flagged(self):
+        r = assess(S(D2=3, D4=3, D5=3, D6=3, D7=3, D8=4))
+        self.assertEqual(r["stage"], 3)
+        self.assertIn("ai-ahead-of-foundations", r["flags"])
+
     # Unknowns produce ranges
     def test_unknown_range(self):
         r = assess(S(D2=2, D4=None, D5=2, D6=2))

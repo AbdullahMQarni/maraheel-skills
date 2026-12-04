@@ -126,7 +126,7 @@ Let D2, D4, D5, D6 be the core scores. For the calculation treat any core score 
 **Spread:** report min–max of the four core scores. If max − min ≥ 2, call the business **uneven** and name the leading and lagging dimensions.
 
 ### Flags (report every one that applies)
-- **AI ahead of foundations:** D8 ≥ 2 and Base ≤ 1 → governance and data risk; add the AI-safety quick win.
+- **AI ahead of foundations:** D8 ≥ 2 and D8 > main stage (AI use has outrun the foundations or governance) → data and governance risk; add the AI-safety quick win and name the missing gate (D4, D7 or the core).
 - **Shadow AI:** D8 = 1, or staff use AI without the owner's knowledge → add a one-page AI use rule to quick wins.
 - **Readiness risk:** D1 ≤ 1 or D3 ≤ 1 → fix ownership/people before buying tools; first step in the plan must address it.
 - **Security gap:** D7 ≤ 1 → add MFA + backups + personal accounts to the 30-day quick wins regardless of stage.

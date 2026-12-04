@@ -32,9 +32,9 @@ def _stage(s: dict) -> int:
     return base
 
 
-def _flags(s: dict, base: int) -> list[str]:
+def _flags(s: dict, stage: int) -> list[str]:
     f = []
-    if s["D8"] is not None and s["D8"] >= 2 and base <= 1:
+    if s["D8"] is not None and s["D8"] >= 2 and s["D8"] > stage:
         f.append("ai-ahead-of-foundations")
     if s["D8"] == 1:
         f.append("shadow-ai")
@@ -65,7 +65,7 @@ def assess(scores: dict) -> dict:
     known_core = [s[d] for d in CORE if s[d] is not None]
     spread = (min(known_core), max(known_core)) if known_core else (None, None)
     base_known = _base(lo_s)
-    flags = _flags(s, base_known)
+    flags = _flags(s, stage_lo)
     if spread[0] is not None and spread[1] - spread[0] >= 2:
         flags.append("uneven")
     return {
