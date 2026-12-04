@@ -119,6 +119,8 @@ Let D2, D4, D5, D6 be the core scores. For the calculation treat any core score 
 4. **Stage 5 (Agentic)** only if: stage-4 conditions **and** D8 = 5 **and** D7 ≥ 4 **and** D5 ≥ 4.
 5. Otherwise **Main stage = Base**.
 
+**Reached vs. complete:** a stage is *reached* when the rule gives it; it is *complete* when all four core dimensions are at or above it. Report "stage 2 (reached; data still at 1)" when uneven, and aim the plan at completing the stage before pushing to the next.
+
 **Unknowns:** if a core dimension is `?`, compute with it at 0 and at 3; if the results differ, report the stage as a range ("1–2, depends on X") and name what would settle it.
 
 **Spread:** report min–max of the four core scores. If max − min ≥ 2, call the business **uneven** and name the leading and lagging dimensions.

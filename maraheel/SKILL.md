@@ -79,7 +79,7 @@ Use `references/rubric.md` exactly: score 8 dimensions 0–5 from evidence, appl
 AI adoption (D8) is also reported as its own **AI track**, because AI use often starts before the foundations are ready; the stage rule decides when it counts toward stages 4–5.
 
 ## 7. Result
-Write it with `templates/report.md`: (a) stage, (b) 360° view, (c) plan, (d) risks and governance, (e) business model (optional), (f) close with progress card. Build the plan from the playbook for their transition, prioritize it, size it to their capacity and budget, and adapt it to their size mode, sector and region.
+Write it with `templates/report.md`: (a) stage, (b) 360° view, (c) plan, (d) risks and governance, (e) business model (optional), (f) close with progress card. Build the plan from the playbook for their transition (stage N → N+1; if stage N is reached but not complete, first use the N−1 → N playbook for the lagging dimensions, then N → N+1), prioritize it with `references/prioritization.md`, size it to their capacity and budget, and adapt it to their size mode, sector and region.
 
 ## 8. Hard rules
 1. **Honest first.** Say what's uncertain. No invented numbers, studies, clients, benchmarks or prices. Calculations use only the user's numbers and are labelled as estimates.
