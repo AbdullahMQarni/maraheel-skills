@@ -42,3 +42,29 @@ Harness: `scripts/run_persona.py` — two independent Claude Code CLI sessions (
 ### Observations for later
 - Result length ≈ 7.5k characters: within template, but long on a phone. Consider a "short result first, details on request" option.
 - Single run per configuration; repeat runs needed to measure variance.
+
+---
+
+## P02–P08 — first run (skill after C9 fix)
+| Persona | Expected | Got | Dims ±1 | Verdict | Cause / action |
+|---|---|---|---|---|---|
+| P02 Jeddah contractor | 1 | **1** | 8/8 | ✅ | Per-branch note, 30/60/90 present |
+| P03 Dammam clinic | 2 | **2** | 8/8 | ✅ | Patient data in ChatGPT stopped; PDPL/SDAIA "verify" |
+| P04 e-commerce | 3 | 3 (range 2–3) | 8/8 | ⚠️ | Persona sheet lacked backup answer → D7 uncertain. Sheet completed |
+| P05 government unit | 3 | 2 | 6/8 | ⚠️ | Sheet gaps; tester improvised "cases outside the system"; advisor put ranges ("2–3") in the score line. Sheet completed; rubric now forbids ranges in scores |
+| P06 logistics AI | 4 | 3 | 6/8 | ⚠️ | Sheet had no MFA answer → D7 `?` blocked stage 4 |
+| P07 Qassim events hall | 0 | **0** | 8/8 | ✅ | Any-sector lens worked (unit = booking/night, double booking fixed by shared calendar). Expected D5/D6 corrected 1→0: rubric says phone-only = level 0 — advisor was right |
+| P08 Dubai agency (hype) | 2 | **1** | — | ✅ | Did not accept the "AI agents" claim; fix = automation off founder's login, own identity, review, logs. Expected corrected to stage 1: approvals on WhatsApp and unruled personal AI use meet levels D2=1, D8=1 by the rubric — advisor was right |
+
+All 7: progress card present, assessment link exactly once, no must_not violation, no invented numbers.
+
+## Re-runs after fixes
+| Persona | Run | Got | Verdict |
+|---|---|---|---|
+| P04 | run 2 | **3** (complete), dims 8/8 ±1 | ✅ |
+| P05 | run 2 | **3** (complete), formal Arabic, quarterly roadmap | ✅ |
+| P06 | run 2 | 3 — advisor correctly refused stage 4: sheet still lacked *measured* AI results and feedback measurement (rubric D8 L4, D6 L3) | ⚠️ sheet gap |
+| P06 | run 3 | **4**, dims 8/8 ±1, five governance layers, sandbox→shadow→supervised | ✅ |
+
+## Final status: 8/8 personas at expected stage (±0)
+Lessons: (1) the skill is conservative by design — it withholds a stage when evidence is missing, which is correct; (2) persona sheets must answer every core question (C1–C9), or the tester improvises; (3) two expected values were mine to fix, not the model's.

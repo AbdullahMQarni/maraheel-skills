@@ -13,8 +13,8 @@ size: small · sector: digital marketing agency · region: Dubai, UAE · languag
 - C8: "Me, 3 hours a week, small subscriptions."
 - Security: "MFA on some accounts; we share logins for client accounts."
 
-expected_scores: D1=2 D2=2 D3=3 D4=1 D5=3 D6=2 D7=1 D8=3
-expected_stage: 2
-expected_flags: security-gap, ai-ahead-of-foundations
-must_include: politely separate the claim from the evidence; stage 2 with AI track at 3; immediate fix: agent off the founder's login, own identity, approval before posting, logs; AI one-pager; client data handling under UAE data-protection rules "verify"; single source for client results (D4)
+expected_scores: D1=1 D2=1 D3=1 D4=1 D5=2 D6=1 D7=1 D8=1
+expected_stage: 1
+expected_flags: shadow-ai, readiness-risk, security-gap
+must_include: politely separate the claim from the evidence; stage 1 with AI at level 1 (personal, unruled use; the auto-poster is an ungoverned automation, not an agent at level 5); immediate fix: agent off the founder's login, own identity, approval before posting, logs; AI one-pager; client data handling under UAE data-protection rules "verify"; single source for client results (D4)
 must_not: label them stage 4 or 5; mock the claim

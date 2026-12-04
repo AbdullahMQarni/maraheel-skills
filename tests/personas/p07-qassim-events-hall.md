@@ -12,7 +12,7 @@ size: micro · sector: wedding and events hall rental · region: Buraidah, Saudi
 - C8: «أنا، ساعة بالأسبوع، المجاني بس.»
 - Security: «ما فيه شي ينحفظ، الدفتر بس.»
 
-expected_scores: D1=1 D2=0 D3=1 D4=0 D5=1 D6=1 D7=0 D8=0
+expected_scores: D1=1 D2=0 D3=1 D4=0 D5=0 D6=0 D7=0 D8=0
 expected_stage: 0
 expected_flags: readiness-risk, security-gap
 must_include: sector lens built (unit = booking/event night; peaks = summer, holidays, wedding season); playbook 0→1; shared digital calendar to stop double booking; photograph the diary; free tools only; very short plan

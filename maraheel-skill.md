@@ -121,7 +121,7 @@ Use this file to score every assessment. Score from **evidence in the user's own
 ### How to score a dimension
 1. Read the level descriptors from 0 upward.
 2. The score is the **highest level whose signs are ALL present** for the business's main way of working (not for one exception, one enthusiastic employee or one pilot).
-3. If they are between two levels, take the **lower** one and note the signs of the next level under "already showing".
+3. Each score is a **single integer 0–5 or `?`** — never a range like "2–3" in the score line. If they are between two levels, take the **lower** one and note the signs of the next level under "already showing".
 4. Write one line of evidence per dimension, quoting the user where possible.
 5. If branches/departments differ by 2+ levels, score each separately and use the **main revenue-generating unit** for the stage calculation.
 
