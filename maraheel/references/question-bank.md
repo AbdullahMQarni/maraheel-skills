@@ -19,6 +19,7 @@ Every question is tagged with the dimension(s) it feeds. After each round, silen
 | C6 | How do customers reach you, how fast do they get an answer, and how do they know where their order/job stands? | D6 |
 | C7 | Does anyone in the business use AI tools (ChatGPT, Gemini, Copilot, etc.), even on their own? For what, and with what kind of data? | D8, D7 |
 | C8 | Who would drive a change like this, how many hours a week could they give it, and what budget range is realistic (free/existing only, small monthly, one-off project — or rather not say)? | D1, D3, budget |
+| C9 | Does each person have their own login, with 2-step verification on email and bank? Are there backups, and has anyone ever tried restoring one? | D7 |
 
 ## Baseline questions (ask at least two; they become the success measures)
 Ask for the user's own estimates. If they don't know, record "unknown — measure for one week" and make measuring a quick win.
@@ -56,7 +57,7 @@ Ask for the user's own estimates. If they don't know, record "unknown — measur
 - **Workaround probe:** "Is there anything you do in Excel or WhatsApp because the system doesn't do it?"
 
 ## Enough-check (before the result)
-You have enough when: D2, D4, D5, D6 each have evidence (or are knowingly `?`), C7 is answered, budget/capacity is known or declined, and at least two baseline numbers exist (or are marked "measure"). Then say "I think I have enough — want the result?" with a 2-line recap. If they correct you, re-score.
+You have enough when: D2, D4, D5, D6 each have evidence (or are knowingly `?`), C7 and C9 are answered (security is never left unknown — it decides the security-gap flag), budget/capacity is known or declined, and at least two baseline numbers exist (or are marked "measure"). Then say "I think I have enough — want the result?" with a 2-line recap. If they correct you, re-score.
 
 ## Quick mode (3 rounds)
-Round 1: C1 + C2. Round 2: C3 + C4 + C7. Round 3: C5 + C8 + B1. Score unknowns as `?`, report ranges, and offer the full assessment afterwards.
+Round 1: C1 + C2. Round 2: C3 + C4 + C7. Round 3: C5 (with B1 folded in) + C8 + C9. Score unknowns as `?`, report ranges, and offer the full assessment afterwards.

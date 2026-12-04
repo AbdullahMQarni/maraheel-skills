@@ -5,7 +5,7 @@
   tester  : fresh session, role-plays the persona from its answer sheet; never sees expected scores
 
 Usage: python3 scripts/run_persona.py tests/personas/p01-riyadh-bakery.md [--max-turns 14]
-Writes the transcript to tests/results/<date>/claude-cli/<persona>.md
+Writes the transcript to tests/results/<date>/claude-cli/<persona>-run<N>.md (never overwrites)
 """
 from __future__ import annotations
 
@@ -70,7 +70,9 @@ def main() -> int:
     date = dt.date.today().isoformat()
     out_dir = ROOT / "tests" / "results" / date / "claude-cli"
     out_dir.mkdir(parents=True, exist_ok=True)
-    out = out_dir / persona_path.name
+    n = 1
+    while (out := out_dir / f"{persona_path.stem}-run{n}.md").exists():
+        n += 1
     lines = [f"# Transcript — {persona_path.stem}", f"date: {date} · models: {', '.join(sorted(models)) or 'unknown'}",
              f"advisor turns: {sum(1 for r, _ in transcript if r == 'advisor')} · ended with card: {END_MARK in reply}", ""]
     for role, text in transcript:
